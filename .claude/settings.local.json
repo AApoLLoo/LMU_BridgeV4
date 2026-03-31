@@ -1,0 +1,10 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(cp \"/c/Users/Antoine/Downloads/pyLMUSharedMemory-master/lmu_data.py\" \"/d/LMU_BridgeV4/pyLMUSharedMemory/lmu_data.py\")",
+      "Bash(cp \"/c/Users/Antoine/Downloads/pyLMUSharedMemory-master/lmu_mmap.py\" \"/d/LMU_BridgeV4/pyLMUSharedMemory/lmu_mmap.py\")",
+      "Bash(cp \"/c/Users/Antoine/Downloads/pyLMUSharedMemory-master/lmu_enum.py\" \"/d/LMU_BridgeV4/pyLMUSharedMemory/lmu_enum.py\")",
+      "Bash(cp \"/c/Users/Antoine/Downloads/pyLMUSharedMemory-master/lmu_type.py\" \"/d/LMU_BridgeV4/pyLMUSharedMemory/lmu_type.py\")"
+    ]
+  }
+}

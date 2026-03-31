@@ -1,0 +1,14 @@
+{
+  "server_url": "https://api.racetelemetrybyfbt.com",
+  "game_rest_api_host": "localhost",
+  "game_rest_api_port": 6397,
+  "update_rate_ms": 50,
+  "rest_api_update_interval_ms": 200,
+  "rest_api_timeout_s": 1.0,
+  "rest_api_retry": 3,
+  "enable_weather_forecast": true,
+  "enable_analysis": false,
+  "lineup_name": "",
+  "driver_pseudo": "",
+  "debug": false
+}
